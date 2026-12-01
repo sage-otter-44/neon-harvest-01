@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON HARVEST — an arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05060f;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: monospace, sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: min(96vw, 960px);
+    height: auto;
+    aspect-ratio: 960 / 600;
+    border: 1px solid #1c2450;
+    border-radius: 6px;
+    box-shadow: 0 0 40px rgba(57, 255, 220, 0.12);
+    cursor: crosshair;
+    background: #05060f;
+  }
+  #hint {
+    color: #8fa3c8;
+    font-size: 12px;
+    margin-top: 10px;
+    letter-spacing: 0.04em;
+  }
+  #hint b { color: #eaf6ff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint"><b>WASD / arrows</b> fly &nbsp;·&nbsp; <b>mouse</b> aim &nbsp;·&nbsp; <b>click / Space</b> shoot &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
